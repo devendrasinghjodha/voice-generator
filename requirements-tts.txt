@@ -1,0 +1,6 @@
+# Coqui TTS (XTTS v2)
+# On Windows you may need Microsoft C++ Build Tools to compile an extension.
+TTS>=0.22
+
+# Torch is required by TTS but is best installed via the official PyTorch selector for your CPU/GPU.
+# If pip doesn't pull a usable wheel automatically, install torch manually first.
